@@ -59,11 +59,11 @@ Previously serving as **Team Lead of the Algorithm Group at the FinTech Lab, Don
 
 ---
 
-### 🚧 Ongoing Research
+### 🚧 Past and Ongoing Research
 
-Below are my main ongoing research projects (some are unpublished). For safety, descriptions are abstracted to methods and research directions, without revealing data or results:
+Below are my main past and ongoing research projects (some are unpublished). For safety, descriptions are abstracted to methods and research directions, without revealing data or results:
 
-- 📄 **FinGLUE** — Benchmark & open dataset for multi-task evaluation of financial LLMs  
+- 📄 **FinGLUE** — Benchmark & open dataset for multi-task evaluation of financial LLMs  ([paper](./material/paper/material/paper/FinGLUE：面向金融大语言模型的多任务评测基准及开源数据集.pdf))  
 - 📊 **Heterogeneous Financial Text Sentiment Modeling** — Multi-task learning for sentiment measurement and market dynamics prediction  
 - ⚙️ **Industrial Fault Diagnosis** — Bayesian transfer learning on industrial fault datasets  
 - 🤖 **Sentiment-Driven Stock Return Prediction** — Using pre-trained language models and time series clustering  
