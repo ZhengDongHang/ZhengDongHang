@@ -64,9 +64,9 @@ Previously serving as **Team Lead of the Algorithm Group at the FinTech Lab, Don
 Below are my main past and ongoing research projects (some are unpublished). For safety, descriptions are abstracted to methods and research directions, without revealing data or results:
 
 - 📄 **FinGLUE** — Benchmark & open dataset for multi-task evaluation of financial LLMs  ([paper](./material/paper/material/paper/FinGLUE：面向金融大语言模型的多任务评测基准及开源数据集.pdf))  
-- 📊 **Heterogeneous Financial Text Sentiment Modeling** — Multi-task learning for sentiment measurement and market dynamics prediction  
-- ⚙️ **Industrial Fault Diagnosis** — Bayesian transfer learning on industrial fault datasets  
-- 🤖 **Sentiment-Driven Stock Return Prediction** — Using pre-trained language models and time series clustering  
+- 📊 **Heterogeneous Financial Text Sentiment Modeling** — Multi-task learning for sentiment measurement and market dynamics prediction ([paper](./material/paper/MTL-FinBERT A Multi-Task Learning Framework.pdf))  ([paper2](./material/paper/基于多任务学习的异质金融文本情绪测度及市场动态关联预测研究_.pdf))  
+- ⚙️ **Industrial Fault Diagnosis** — Bayesian transfer learning on industrial fault datasets ([paper](./material/paper/贝叶斯迁移学习.pdf)) 
+- 🤖 **Sentiment-Driven Stock Return Prediction** — Using pre-trained language models and time series clustering  ([paper](./material/paper/Sentiment-Driven Stock Return Prediction via Pre-trained Language Models and Time Series Clustering.pdf))  
 
 > 💡 Note: Descriptions focus on research directions and methods only. No sensitive data, model parameters, or results are included.
 
